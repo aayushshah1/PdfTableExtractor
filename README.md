@@ -157,6 +157,14 @@ python explore_pdf.py path/to/your/file.pdf
 - Ensure all dependencies are correctly installed
 - Check the console/terminal for error messages
 
+## Contributing
+
+We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+
+For Git workflow questions (like handling additional commits in pull requests), see:
+- [Quick PR Guide](QUICK_PR_GUIDE.md) - Simple answer to common PR questions
+- [Git Workflow Guide](GIT_WORKFLOW_GUIDE.md) - Comprehensive Git workflow documentation
+
 ## Acknowledgments
 
 - Built with pdfplumber for table extraction
